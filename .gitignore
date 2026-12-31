@@ -18,8 +18,11 @@ logs
 .fleet
 .idea
 *.local
+.vercel
 
 # Local env files
 .env
 .env.*
 !.env.example
+
+.vercel
