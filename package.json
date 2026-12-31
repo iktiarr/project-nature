@@ -1,0 +1,18 @@
+{
+  "name": "the-nature-guardians",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5"
+  }
+}
